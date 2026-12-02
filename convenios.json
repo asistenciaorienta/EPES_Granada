@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-02T10:53:45.069Z"
+    "ultima_actualizacion": "2026-12-02T10:54:42.258Z"
   },
   "datos": [
     {
@@ -2261,6 +2261,20 @@
         {
           "calle": "C/ Buensuceso, Nº1 Bajo Granada (Granada) CP. 18002",
           "codigo_postal": "18002",
+          "municipio": "Granada"
+        }
+      ]
+    },
+    {
+      "id": "CV0724",
+      "id_convenio": "CV0724",
+      "convocatoria": "2025-27",
+      "cif": "G18676270",
+      "nombre": "DAÑO CEREBRAL GRANADA",
+      "centros": [
+        {
+          "calle": "C/ Doctor Medina Olmos, 58",
+          "codigo_postal": "18015",
           "municipio": "Granada"
         }
       ]
