@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-02T10:54:42.258Z"
+    "ultima_actualizacion": "2026-12-02T10:54:56.471Z"
   },
   "datos": [
     {
@@ -4455,6 +4455,25 @@
           "calle": "C/ Belen, Nº 8 Huétor Tájar (Granada) CP. 18360",
           "codigo_postal": "18360",
           "municipio": "Huétor Tájar"
+        }
+      ]
+    },
+    {
+      "id": "CV0725",
+      "id_convenio": "CV0725",
+      "convocatoria": "2025-27",
+      "cif": "B54577275",
+      "nombre": "JD Spain Sports Fashion 2010 S.L.",
+      "centros": [
+        {
+          "calle": "Nevada Shopping, Av. de las Palmeras nº 75,",
+          "codigo_postal": "18100",
+          "municipio": "Armilla (Granada)"
+        },
+        {
+          "calle": "C/ Recogidas, 21.",
+          "codigo_postal": "18005",
+          "municipio": "Granada"
         }
       ]
     },
