@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-04T10:15:15.416Z"
+    "ultima_actualizacion": "2026-12-04T10:15:53.766Z"
   },
   "datos": [
     {
@@ -1575,6 +1575,11 @@
       "cif": "G56893100",
       "nombre": "CECOT GRANADA",
       "centros": [
+        {
+          "calle": "Avda. Madrid, 34",
+          "codigo_postal": "18003",
+          "municipio": "Granada"
+        },
         {
           "calle": "Calle/ Santa Clotilde, 3. CP. 18003",
           "codigo_postal": "18003",
