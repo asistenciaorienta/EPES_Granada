@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-14T08:35:42.880Z"
+    "ultima_actualizacion": "2026-12-14T08:55:35.235Z"
   },
   "datos": [
     {
@@ -4432,6 +4432,20 @@
       "cif": "F18072371",
       "nombre": "IRIS S.C.A",
       "centros": []
+    },
+    {
+      "id": "CV0732",
+      "id_convenio": "CV0732",
+      "convocatoria": "2025-27",
+      "cif": "B26811943",
+      "nombre": "ISARCE MOTORSPORT SL.",
+      "centros": [
+        {
+          "calle": "Carretera Granada-Sevilla Salida 203 S/N.C.P.",
+          "codigo_postal": "18360",
+          "municipio": "Huétor Tájar"
+        }
+      ]
     },
     {
       "id": "CV0586",
