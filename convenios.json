@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-11T11:05:32.760Z"
+    "ultima_actualizacion": "2026-12-14T08:35:42.880Z"
   },
   "datos": [
     {
@@ -750,6 +750,20 @@
           "calle": "C/ Rosalia de Castro, Nº1 Huétor Tájar (Granada) CP. 18360",
           "codigo_postal": "18360",
           "municipio": "Huétor Tájar"
+        }
+      ]
+    },
+    {
+      "id": "CV0226",
+      "id_convenio": "CV0226",
+      "convocatoria": "2025-27",
+      "cif": "G18866343",
+      "nombre": "ASOCIACION DE OSTOMIZADOS DE GRANADA (AOGRA)",
+      "centros": [
+        {
+          "calle": "c/ Andrés Segovia 60",
+          "codigo_postal": "18008",
+          "municipio": "GRANADA"
         }
       ]
     },
