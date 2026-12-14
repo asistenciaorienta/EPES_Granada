@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-14T08:55:35.235Z"
+    "ultima_actualizacion": "2026-12-14T09:00:49.824Z"
   },
   "datos": [
     {
@@ -2603,6 +2603,20 @@
           "calle": "Calle Horno Marina 13. Granada. 18001.",
           "codigo_postal": "18001",
           "municipio": "Granada"
+        }
+      ]
+    },
+    {
+      "id": "CV0727",
+      "id_convenio": "CV0727",
+      "convocatoria": "2025-27",
+      "cif": "B26868976",
+      "nombre": "DULCEANGEL BENIDORM, S.L",
+      "centros": [
+        {
+          "calle": "C/Santa Cecilia, 10- B",
+          "codigo_postal": "18194",
+          "municipio": "Churriana de la Vega (Granada)"
         }
       ]
     },
