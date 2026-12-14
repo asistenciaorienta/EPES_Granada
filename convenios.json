@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-14T09:26:32.906Z"
+    "ultima_actualizacion": "2026-12-14T09:29:22.645Z"
   },
   "datos": [
     {
@@ -3787,6 +3787,20 @@
           "calle": "C/ Salobreña, 98. Polígono Juncaril.",
           "codigo_postal": "18220",
           "municipio": "Albolote (Granada)"
+        }
+      ]
+    },
+    {
+      "id": "CV0733",
+      "id_convenio": "CV0733",
+      "convocatoria": "2025-27",
+      "cif": "B18068452",
+      "nombre": "GRANADIET SL.",
+      "centros": [
+        {
+          "calle": "Calle La Coruña, 15",
+          "codigo_postal": "180151",
+          "municipio": "OGÍJARES"
         }
       ]
     },
