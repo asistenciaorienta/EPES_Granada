@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-14T09:29:22.645Z"
+    "ultima_actualizacion": "2026-12-14T09:30:10.499Z"
   },
   "datos": [
     {
@@ -782,6 +782,20 @@
         {
           "calle": "Av. de la Ciencia, 2, Centro Cultural Caja Granada, Planta Baja",
           "codigo_postal": "18006",
+          "municipio": "GRANADA"
+        }
+      ]
+    },
+    {
+      "id": "CV0728",
+      "id_convenio": "CV0728",
+      "convocatoria": "2025-27",
+      "cif": "G04014064",
+      "nombre": "ASOCIACIÓN DE PERSONAS CON DISCAPACIDAD VERDIBLANCA",
+      "centros": [
+        {
+          "calle": "Avenida de Madrid nº 7.",
+          "codigo_postal": "18012",
           "municipio": "GRANADA"
         }
       ]
