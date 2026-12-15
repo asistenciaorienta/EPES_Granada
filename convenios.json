@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-14T09:30:10.499Z"
+    "ultima_actualizacion": "2026-12-15T10:31:48.164Z"
   },
   "datos": [
     {
@@ -6773,6 +6773,20 @@
           "calle": "Plaza Manuel Siles López, 13",
           "codigo_postal": "18213",
           "municipio": "Jun"
+        }
+      ]
+    },
+    {
+      "id": "CV0719",
+      "id_convenio": "CV0719",
+      "convocatoria": "2025-27",
+      "cif": "B19696889",
+      "nombre": "SUPERMERCADOS SANTA RITA S.L",
+      "centros": [
+        {
+          "calle": "Calle San Miguel, 44 Bajo",
+          "codigo_postal": "18100",
+          "municipio": "ARMILLA"
         }
       ]
     },
