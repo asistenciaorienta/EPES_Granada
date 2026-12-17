@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-12-17T11:37:51.704Z"
+    "ultima_actualizacion": "2026-12-17T11:39:17.111Z"
   },
   "datos": [
     {
@@ -5662,6 +5662,20 @@
           "calle": "C/ MOTRIL R-133, ALBOLOTE (GRANADA) 18220",
           "codigo_postal": "18220",
           "municipio": "Albolote"
+        }
+      ]
+    },
+    {
+      "id": "CV0730",
+      "id_convenio": "CV0730",
+      "convocatoria": "2025-27",
+      "cif": "B18321935",
+      "nombre": "PANADERIA EDUARDO VILCHEZ SL",
+      "centros": [
+        {
+          "calle": "calle Julian Besteiro, 1",
+          "codigo_postal": "1817O",
+          "municipio": "Alfacar"
         }
       ]
     },
